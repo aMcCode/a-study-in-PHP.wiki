@@ -80,7 +80,7 @@ Within the Ampps folder where all the tools are installed. In my case, I accepte
 <li>Start the Apache server using the AMPPS interface. It may be running by default.</li>
 <li>Open a browser and type localhost/test.php. The result is displayed below.</li>
 
-![Sample Program](/helloworld.jpg "Sample Hello World Program")
+![helloworld](https://github.com/user-attachments/assets/8088324d-526f-4818-a37d-e672e81ead69)
 </ul>
 
 4. **How do you write comments in your language?**
@@ -104,4 +104,4 @@ Within the Ampps folder where all the tools are installed. In my case, I accepte
 <li>https://www.w3schools.com/php/default.asp</li>
 <li>https://www.php.net/</li>
 </ul>
-![helloworld](https://github.com/user-attachments/assets/8088324d-526f-4818-a37d-e672e81ead69)
+
