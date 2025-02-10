@@ -347,4 +347,4 @@
 - Duckett, J. (2022). PHP & MySQL: Server-side Web Development. United Kingdom: Wiley.
 - https://www.w3schools.com/php/default.asp
 - https://www.w3schools.com/php/php_looping.asp
-- https://www.php.net/manual/en/language.types.boolean.php?utm_source=chatgpt.com
+- https://www.php.net/manual/en/language.types.boolean.php
